@@ -1,0 +1,5 @@
+{
+  "name": "企业展厅预约系统",
+  "description": "一个轻量级的企业展厅预约与讲解员自动分配系统，支持冲突检测、轮循分配及管理员后台管理。",
+  "requestFramePermissions": []
+}
